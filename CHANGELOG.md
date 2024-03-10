@@ -4,3 +4,4 @@
 - 2024-03-08: add collection config
 - 2024-03-09: style landing page
 - 2024-03-09: refactor contract for gas efficiency
+- 2024-03-10: add whitelist merkle verification
