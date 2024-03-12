@@ -7,3 +7,4 @@
 - 2024-03-10: add whitelist merkle verification
 - 2024-03-10: add whitelist merkle verification
 - 2024-03-11: add initial project scaffold
+- 2024-03-12: add whitelist merkle verification
